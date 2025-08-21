@@ -1,0 +1,102 @@
+*{ 
+margin: 0px;
+padding: 0px;
+}
+.header{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+}
+.image{
+    padding: 42px, 41px;
+    width: 5%;
+}
+.search-select{
+    font-weight: 600;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 24px;
+    padding-right: 24px;
+    border: 1px black solid;
+    border-radius: 2px;
+}
+.nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+  font-weight: 600;
+   width: 60%;
+   padding: 6px;
+}
+.register{
+    width: 120px;
+    height: 40px;
+    justify-content: space-evenly;
+    align-items: center;
+    font-weight: bold;
+    background-color: rgb(90, 75, 218);
+    color: white;
+    border: 1px black solid;
+    border-radius: 2px;
+}
+.main-first{
+    display: flex;
+    justify-content: space-evenly;
+
+  } 
+  .main-second{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 20px;
+  }
+  .first-one{
+    width: 30%;
+    margin: 20px;
+    padding: 20px;
+  }
+  .first-one h1{
+    font-weight: 900;
+  }
+  .first-one span{
+    color: rgb(90, 75, 218);
+  }
+  .first-one p{
+    margin-top: 20px;
+  }
+  .started{
+    margin-top: 20px;
+    background-color: rgb(90, 75, 218);
+    color: white;
+    width: 200px;
+    height: 40px;
+    font-size: 20px;
+    border-radius: 2px;
+  }
+.results-1{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 25px;
+}
+.results-2{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 15px;
+}
+.results-3{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 15px;
+}
+.selected-student{
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+} 
+.h3{
+  color: aqua;
+}
